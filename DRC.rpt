@@ -1,0 +1,25 @@
+** Drc report for Buck_Converter_Project.kicad_pcb **
+** Created on 2025-10-26T05:16:24+0530 **
+
+** Found 4 DRC violations **
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4250 mm)
+    Rule: board setup constraints edge; error
+    @(160.5000 mm, 129.5000 mm): Segment on Edge.Cuts
+    @(119.0000 mm, 128.0000 mm): PTH pad 1 [GND] of J2
+[unresolved_variable]: Unresolved text variable
+    Local override; error
+    @(119.0000 mm, 100.5000 mm): PCB text '${REFERENCE}' on F.Fab
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(160.5000 mm, 129.5000 mm): Segment on Edge.Cuts
+    @(158.5000 mm, 129.7800 mm): Reference field of J4
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(158.0000 mm, 102.2800 mm): Reference field of J3
+    @(158.2600 mm, 103.3044 mm): Segment of C4 on F.Silkscreen
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** End of Report **
